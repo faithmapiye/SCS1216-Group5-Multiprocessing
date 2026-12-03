@@ -1,13 +1,14 @@
-# SCS1216-Group5-Multiprocessing
+# Beating the Deadline Rush
+SCS1216-Group5-Multiprocessing
 | Student_Name | Student_Number |
 | --- | --- |
 | Faith Mapiye | N02641586C |
-| Zinzile P Phakathi | N026 |
-| Thandeka B Ndlovu | N026 |
-| Mzingaye S Nkiwane | N026 |
-| Wynn T Chimpaka | N026 |
-| Kimpton Jnr  | N026 |
-| Row 7, Col 1 | N026 |
-| Row 8, Col 1 | N026 |
-| Row 9, Col 1 | N026 |
-| Row 10, Col 1 | N026 |
+| Zinzile P Phakathi | N02650571S |
+| Thandeka B Ndlovu | N02640417Y |
+| Mzingaye S Nkiwane | N02641740M |
+| Wynn T Chimpaka | N02640373L |
+| Kimpton Jnr T Chigodora  | N02640459E |
+| Isheanesu D Sabeta | N02645640N |
+| Ushe G Mafukidze | N02643979Y |
+| Nathaniel Hlatshwayo | N02647990D |
+| Xentrie Zondo | N02646388H |
