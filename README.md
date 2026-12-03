@@ -12,3 +12,6 @@ SCS1216-Group5-Multiprocessing
 | Ushe G Mafukidze | N02643979Y |
 | Nathaniel Hlatshwayo | N02647990D |
 | Xentrie Zondo | N02646388H |
+
+Research question:
+ 
