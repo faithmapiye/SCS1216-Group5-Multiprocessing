@@ -2,16 +2,13 @@ Beating the Deadline Rush: Benchmark Protocol, Evidence and Pre-Run Prediction
 
 SCS 1216 | Group 5 | Topic 5: Multiprocessing | Role 8: Benchmark Design & Prediction Lead
 
-
-Research question: How much faster does a batch of trade records process on 2 and 4 worker processes than on 1 worker, on a typical student laptop?
-
-Aim: To find out how much speedup multiprocessing gives for a batch of real international trade records, and where adding workers stops paying off.
-
-Objective 1: Build a Python program that validates each record in a fixed batch and computes an estimated duty from its trade value, running on 1, 2 or 4 worker processes.
-
-Objective 2: Run it on a real public trade dataset (Section 3) and record the processing time for each worker count.
-
-Objective 3: Evaluate the results. Measure the median time for 1, 2 and 4 workers (5 runs each) and calculate speedup S = T1/Tp and efficiency S/p. Compare these against the 1-worker baseline T1 and our dated prediction. Success means identical output for 1, 2 and 4 workers, all 15 hand-checked rows matching, and honest reporting even if S is below 1.
+Research question: How can multiprocessing improve the speed of large amount of tax, customs or trade records at ZIMRA
+Aim:  To investigate how multiprocessing can improve the speed of processing large amounts of records by comparing processing using 1, 2 and 4 workers
+ Objectives:
+1. To explain the concept of multiprocessing and how it allows multiple workers to process records at the same time
+2. To develop a benchmark that processes the same batch of public records using 1, 2 and 4 workers to compare their processing speed
+3. To develop the performance of the benchmark by measuring the processing time for 2 and 4 workers against the 1 worker baseline and checking whether the results are correct and processing time is reduced
+4. Evaluate the results. Measure the median time for 1, 2 and 4 workers (5 runs each) and calculate speedup S = T1/Tp and efficiency S/p. Compare these against the 1-worker baseline T1 and our dated prediction. Success means identical output for 1, 2 and 4 workers, all 15 hand-checked rows matching, and honest reporting even if S is below 1.
 
 2. Topic coverage (Part c)
 
