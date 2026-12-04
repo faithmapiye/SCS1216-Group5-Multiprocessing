@@ -34,3 +34,16 @@ Overhead	          Accounts for the extra cost of parallel work  	More workers m
 Workers may also spend time waiting for shared resources or for other workers to complete their tasks.
 As a result, increasing the number of workers does not always produce a proportional improvement in performance.
 Relevance to the ZIMRA scenario: In my analysis, I recognised that although using four workers may speed up record processing, additional overhead is introduced when distributing work and combining results. For this reason, the benchmark compares the actual execution times of 1, 2 and 4 workers to determine whether the added parallelism delivers a meaningful performance benefit.
+
+
+References
+
+Kulcu, S. (n.d.). Chapter 12: Multiprocessor Systems – Operating Systems Lecture Notes. https://sercankulcu.github.io/files/os/notes/Chapter_12_Multiprocessor_Systems_Lecture_Notes.html
+
+Linux Kernel Documentation. (2024). CPUSETS. https://docs.kernel.org/6.7/admin-guide/cgroup-v1/cpusets.html
+
+Microsoft Learn. (n.d.). Synchronization and Multiprocessor Issues. https://learn.microsoft.com/en-us/windows/win32/sync/synchronization-and-multiprocessor-issues
+
+Linux Kernel Labs. (n.d.). Symmetric Multi-Processing. https://linux-kernel-labs.github.io/refs/heads/master/lectures/smp.html
+
+Juhász, Z. (2014). Parallel Computing. University of Pannonia and University of Szeged. https://mik.uni-pannon.hu/docs/tananyagok/Parallel%20Computing.pdf
