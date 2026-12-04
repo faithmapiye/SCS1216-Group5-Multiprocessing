@@ -13,5 +13,10 @@ SCS1216-Group5-Multiprocessing
 | Nathaniel Hlatshwayo | N02647990D |
 | Xentrie Zondo | N02646388H |
 
-Research question:
+*Research question:* How can multiprocessing improve the speed of large amount of tax, customs or trade records at ZIMRA
+ *Aim:* To investigate how multiprocessing can improve the speed of processing large amounts of records by comparing processing using 1, 2 and 4 workers
+ *Objectives:* 
+1. To explain the concept of multiprocessing and how it allows multiple workers to process records at the same time
+2. To develop a benchmark that processes the same batch of public records using 1, 2 and 4 workers to compare their processing speed
+3. To develop the performance of the benchmark by measuring the processing time for 2 and 4 workers against the 1 worker baseline and checking whether the results are correct and processing time is reduced
  
